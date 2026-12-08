@@ -1,0 +1,1723 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "d8018082-f279-11f1-93be-a9d9eefcfd47",
+    "deck_config_uuid": "d801d370-f279-11f1-93be-a9d9eefcfd47",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "d801d370-f279-11f1-93be-a9d9eefcfd47",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [
+        "015db987f0355b872b624cce85cd3157_r92ex4bm.jpg",
+        "03e91157f2b76db78872bb2a7affcac0_91czv42p.jpg",
+        "06a006f8a5ab743fd97168942db578d7_1agdwhby.jpg",
+        "0e6a6218e15aea199d31d148fd3dac66_aulc8d1t.jpg",
+        "12e5166ab839dcff8283a8ec9abc50e2_9cu9jgp8.jpg",
+        "13444c1930336f37a2a1875f299d009f_3lgh_53v.jpg",
+        "164e9543c2c8a1d1a17d2cdb7cc11291_h0yx2p85.jpg",
+        "17ff974ee9a1dcd2ef1f916a07e96ddc_1vmbnvrp.jpg",
+        "1b65491c16ebef114e83455f9b0c0e89_vjh_wydi.jpg",
+        "328753bd42df8e837c6d49ffd9a14c0b_qfz_f1jv.jpg",
+        "493a56d575750d4a88c8599b9f440171_061a1vmm.jpg",
+        "52f1e90b4ca6fc8793c87bf0fdaf0290_z5nf0w1u.jpg",
+        "5417776520f5fade969aa2f93148d736_uvzthkpr.jpg",
+        "5e385b32cb826f4e245323a1f07cfd5d_znv3cxq2.jpg",
+        "6409c0eaf50d6f4f5605420ff3b5922d_7zjnmht4.jpg",
+        "6a1a0f700c72d1bf473a728166425c3b_5eos1lwy.jpg",
+        "794baf8650b04a7edf09a9762554b40f_yiwfvswi.jpg",
+        "8709e219f4ad945bbb4ecae8d8422b9d_avtjj2kd.jpg",
+        "956613ac0a5d30c3d3d16fb11ae459c5_uvqqjk2y.jpg",
+        "96051737de7f7d22782ed05ff34e9d7c_uzucxjar.jpg",
+        "d2051dc9adc5f848d526c0f19121d360_pt0exdz5.jpg",
+        "d47c8b1751dfe36ed4e9485b7b97ee41_fw3v0_78.jpg",
+        "da1c0f7b27f855d1fcfb6b20e108bd1c_14la4hma.jpg",
+        "e1d75ef005d9a668bf5798a5f2c9af1f_b2tr4prl.jpg",
+        "e6693f8573998ef2da860ba9c2e24599_xgda4y84.jpg",
+        "ee2ba56cb69ae42ad4d743cea162fd97__grv0x0r.jpg",
+        "images-92c5fa7e1df824cf8321871211f598b6c5ab0c1b.jpg",
+        "img_96ee4cqb.jpg",
+        "img_t47rfizj.jpg",
+        "img_xdpbmv9x.jpg",
+        "smiling-man-with-arms-crossed-denim-shirt_1295366-183098.jpg"
+    ],
+    "name": "German",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 6581619259446193153,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -870093515273843408,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -5378138075243161445,
+                    "name": "Image",
+                    "ord": 2,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}\n{{tts de_DE hypertts_preset=Back_realtime_2 voices=HyperTTS:Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 4222340797557562936,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}\n\n\n"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "also",
+                "auch",
+                ""
+            ],
+            "guid": "GYOr<Y]p2y",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "also"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "example",
+                "das Beispiel, die Beispiele",
+                ""
+            ],
+            "guid": "KczXGdvo0#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "example"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "thanks",
+                "danke",
+                ""
+            ],
+            "guid": "mu(]GOO~Yw",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "thanks"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I&#x27;m doing well.",
+                "Es geht mir gut.",
+                ""
+            ],
+            "guid": "vMk<Z!Xmyq",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "doing",
+                "I'm",
+                "well."
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "It is 9 o&#x27;clock.",
+                "Es ist 09:00 Uhr.",
+                ""
+            ],
+            "guid": "zW<`MZDkpC",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "9",
+                "is",
+                "It",
+                "o'clock."
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Ms/Mrs",
+                "Frau",
+                ""
+            ],
+            "guid": "lXySfgc=,o",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "Ms/Mrs"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "woman",
+                "die Frau, die Frauen",
+                "<img src=\"img_t47rfizj.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "b?MB]O,Q|;",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "woman"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "well; good",
+                "gut",
+                ""
+            ],
+            "guid": "d+,lO{/Z5C",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "good",
+                "well;"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Good evening.",
+                "Guten Abend.",
+                ""
+            ],
+            "guid": "rS0}F0Sx`i",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "evening.",
+                "good"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Good morning.",
+                "Guten Morgen.",
+                ""
+            ],
+            "guid": "JjT9UjwKGO",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "good",
+                "morning."
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Hello.; Good day.",
+                "Guten Tag.",
+                ""
+            ],
+            "guid": "IK-xYFA^W1",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "day.",
+                "good",
+                "Hello.;"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Hello!",
+                "Hallo!",
+                ""
+            ],
+            "guid": "k<R&Z(CZtd",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "Hello!"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Mr",
+                "Herr",
+                ""
+            ],
+            "guid": "w|o)];g(>x",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "Mr"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "man",
+                "der Mann, die Männer",
+                "<a href=\"https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;url=https%3A%2F%2Fwww.magnific.com%2Fphotos%2Fman&amp;ved=0CBcQjRxqFwoTCJjOt--Ov5gDFQAAAAAdAAAAABA3&amp;opi=89978449\"><img alt=\"Man Photos - Download Free High-Quality Pictures | Magnific (formerly  Freepik)\" src=\"smiling-man-with-arms-crossed-denim-shirt_1295366-183098.jpg\"></a>"
+            ],
+            "guid": "zF`<{k*;I+",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "man"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "not",
+                "nicht",
+                ""
+            ],
+            "guid": "I(1YBJWXbk",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "or",
+                "oder",
+                ""
+            ],
+            "guid": "G6gC+TQ/>g",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "or"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "nice; beautiful; pretty",
+                "schön",
+                ""
+            ],
+            "guid": "x=#<~LpAb%",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "beautiful;",
+                "nice;",
+                "pretty"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "o&#x27;clock",
+                "Uhr",
+                ""
+            ],
+            "guid": "uM(Asc0&$A",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "o'clock"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "and",
+                "und",
+                ""
+            ],
+            "guid": "q3R+Odi=e]",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "and"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How about you? (informal)",
+                "Und dir?",
+                ""
+            ],
+            "guid": "ml!KCXXC.c",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(informal)",
+                "about",
+                "How",
+                "you?"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How about you? (formal)",
+                "Und Ihnen?",
+                ""
+            ],
+            "guid": "yXsOL~h-MQ",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(formal)",
+                "about",
+                "How",
+                "you?"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How are you? (informal)",
+                "Wie geht es dir?",
+                ""
+            ],
+            "guid": "t5V^}CS}ys",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(informal)",
+                "are",
+                "How",
+                "you?"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How are you? (formal)",
+                "Wie geht es Ihnen?",
+                ""
+            ],
+            "guid": "dEKv*$oU]~",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(formal)",
+                "are",
+                "How",
+                "you?"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bank",
+                "die Bank, die Banken",
+                "<img src=\"6a1a0f700c72d1bf473a728166425c3b_5eos1lwy.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "i5i1QYxsSI",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "bank"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "please",
+                "bitte",
+                ""
+            ],
+            "guid": "Fyv=p6g#gC",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "please"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "office",
+                "das Büro, die Büros",
+                "<a href=\"https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;url=https%3A%2F%2Fwww.wework.com%2Fl%2Fcoworking-space%2Fmanhattan--new-york-city--NY&amp;ved=0CBcQjRxqFwoTCOjY3dWOv5gDFQAAAAAdAAAAABA4&amp;opi=89978449\"><img alt=\"Coworking Space &amp; Shared Offices in Manhattan | WeWork\" src=\"images-92c5fa7e1df824cf8321871211f598b6c5ab0c1b.jpg\"></a>"
+            ],
+            "guid": "w)>S{oF}`a",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "office"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bus",
+                "der Bus, die Busse",
+                "<img src=\"493a56d575750d4a88c8599b9f440171_061a1vmm.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "oa~G]c73x~",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "bus"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "computer",
+                "der Computer, die Computer",
+                "<img src=\"img_96ee4cqb.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "lj[L+;8V=a",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "computer"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "email",
+                "die E-Mail, die E-Mails",
+                "<img src=\"956613ac0a5d30c3d3d16fb11ae459c5_uvqqjk2y.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "cn&lk^J|.R",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "email"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "family",
+                "die Familie, die Familien",
+                "<img src=\"03e91157f2b76db78872bb2a7affcac0_91czv42p.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "n#1:(VRhOt",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "family"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "airport",
+                "der Flughafen, die Flughäfen",
+                "<img src=\"015db987f0355b872b624cce85cd3157_r92ex4bm.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "G[IaX9Ad`z",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "airport"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "guitar",
+                "die Gitarre, die Gitarren",
+                "<img src=\"1b65491c16ebef114e83455f9b0c0e89_vjh_wydi.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "sle)4OO.EN",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "guitar"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "hobby",
+                "das Hobby, die Hobbys",
+                ""
+            ],
+            "guid": "tQEitZ$tt_",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "hobby"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "hotel",
+                "das Hotel, die Hotels",
+                "<img src=\"e6693f8573998ef2da860ba9c2e24599_xgda4y84.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "I.`21?M,~&",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "hotel"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "information",
+                "die Information",
+                ""
+            ],
+            "guid": "Kf=X[x_S3E",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "information"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "coffee",
+                "der Kaffee, die Kaffees",
+                "<img src=\"164e9543c2c8a1d1a17d2cdb7cc11291_h0yx2p85.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "l~n97OhM>P",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "coffee"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "No problem.",
+                "Kein Problem.",
+                ""
+            ],
+            "guid": "E_.jM=YSz#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "No",
+                "problem."
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "movie theater",
+                "das Kino, die Kinos",
+                "<img src=\"06a006f8a5ab743fd97168942db578d7_1agdwhby.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "s632cPhTYp",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "movie",
+                "theater"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "concert",
+                "das Konzert, die Konzerte",
+                "<img src=\"da1c0f7b27f855d1fcfb6b20e108bd1c_14la4hma.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "yv$R11YxNE",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "concert"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "culture",
+                "die Kultur",
+                ""
+            ],
+            "guid": "v**!)Z{<4Z",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "culture"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "museum",
+                "das Museum, die Museen",
+                "<img src=\"96051737de7f7d22782ed05ff34e9d7c_uzucxjar.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "Q*B}kF9Fqb",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "museum"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "music",
+                "die Musik",
+                "<img src=\"5417776520f5fade969aa2f93148d736_uvzthkpr.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "uEk$tty)}4",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "music"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "pilot (male)",
+                "der Pilot, die Piloten",
+                "<img src=\"ee2ba56cb69ae42ad4d743cea162fd97__grv0x0r.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "jgEEFVs$=T",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(male)",
+                "pilot"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "pilot (female)",
+                "die Pilotin, die Pilotinnen",
+                "<img src=\"8709e219f4ad945bbb4ecae8d8422b9d_avtjj2kd.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "uzMvz2bHUq",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(female)",
+                "pilot"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "pizza",
+                "die Pizza, die Pizzen",
+                "<img src=\"d2051dc9adc5f848d526c0f19121d360_pt0exdz5.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "v?<V2`/>GL",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "pizza"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "problem",
+                "das Problem, die Probleme",
+                ""
+            ],
+            "guid": "dvoV+CZzY*",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "problem"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "restaurant",
+                "das Restaurant, die Restaurants",
+                "<img src=\"e1d75ef005d9a668bf5798a5f2c9af1f_b2tr4prl.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "v;R1#,BZT)",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "restaurant"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "spaghetti",
+                "die Spaghetti",
+                "<img src=\"12e5166ab839dcff8283a8ec9abc50e2_9cu9jgp8.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "ChkL8!Z$t8",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "spaghetti"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "sports; exercise",
+                "der Sport",
+                "<img src=\"17ff974ee9a1dcd2ef1f916a07e96ddc_1vmbnvrp.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "Heq#c@tewU",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "exercise",
+                "sports;"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "student (male)",
+                "der Student, die Studenten",
+                "<img src=\"794baf8650b04a7edf09a9762554b40f_yiwfvswi.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "u![(B`a1BH",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(male)",
+                "student"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "student (female)",
+                "die Studentin, die Studentinnen",
+                "<img src=\"52f1e90b4ca6fc8793c87bf0fdaf0290_z5nf0w1u.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "n>a%{R2Msw",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(female)",
+                "student"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to study (something, at a college or university)",
+                "(etwas) studieren",
+                "<img src=\"img_xdpbmv9x.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "q8j~rn0=sH",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "(something,",
+                "a",
+                "at",
+                "college",
+                "or",
+                "study",
+                "to",
+                "university)"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "supermarket",
+                "der Supermarkt, die Supermärkte",
+                ""
+            ],
+            "guid": "k`MVw>Td~^",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "supermarket"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "taxi",
+                "das Taxi, die Taxis",
+                ""
+            ],
+            "guid": "G79SE%iAV~",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "taxi"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "telephone",
+                "das Telefon, die Telefone",
+                "<img src=\"6409c0eaf50d6f4f5605420ff3b5922d_7zjnmht4.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "B^%oXWxPpt",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "telephone"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "theater",
+                "das Theater, die Theater",
+                "<img src=\"5e385b32cb826f4e245323a1f07cfd5d_znv3cxq2.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "lJCmxJO-Rr",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "theater"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "toilet",
+                "die Toilette, die Toiletten",
+                "<img src=\"328753bd42df8e837c6d49ffd9a14c0b_qfz_f1jv.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "Knd:RqsXs>",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "toilet"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "university; college",
+                "die Universität, die Universitäten",
+                "<img src=\"13444c1930336f37a2a1875f299d009f_3lgh_53v.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "J8x@Ts9G$0",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "college",
+                "university;"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "downtown; city center",
+                "das Zentrum, die Zentren",
+                "<img src=\"d47c8b1751dfe36ed4e9485b7b97ee41_fw3v0_78.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "olfio(8|KX",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "center",
+                "city",
+                "downtown;"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Goodbye.",
+                "Auf Wiedersehen.",
+                ""
+            ],
+            "guid": "yCXb([UO*#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "See you soon.",
+                "Bis bald.",
+                ""
+            ],
+            "guid": "Ek}Ie-Co1E",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Thank you!",
+                "Danke schön!",
+                ""
+            ],
+            "guid": "G#*Hh1T*Si",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Have a good trip!",
+                "Gute Reise!",
+                ""
+            ],
+            "guid": "M,9dLW|>r[",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "help",
+                "die Hilfe, die Hilfen",
+                ""
+            ],
+            "guid": "s`*/QhY>Z*",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "yes",
+                "ja",
+                ""
+            ],
+            "guid": "Qq?SK)-2Xy",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "So long! / Take care!",
+                "Mach's gut!",
+                ""
+            ],
+            "guid": "kBI*Sg^_st",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "bag",
+                "die Tasche, die Taschen",
+                "<img src=\"0e6a6218e15aea199d31d148fd3dac66_aulc8d1t.jpg\" class=\"imgsearch\">"
+            ],
+            "guid": "NttpTX79_s",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Bye.",
+                "Tschüss!",
+                ""
+            ],
+            "guid": "yPhbMzniKt",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Many thanks!",
+                "Vielen Dank!",
+                ""
+            ],
+            "guid": "I}b5l}#z+u",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "the answer",
+                "die Antwort, die Antworten",
+                ""
+            ],
+            "guid": "q=XiU{hmeo",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "correct",
+                "richtig",
+                ""
+            ],
+            "guid": "y4JWykF[C|",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "incorrect / wrong",
+                "falsch",
+                ""
+            ],
+            "guid": "cgq4AYE7mf",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "excuse me / sorry",
+                "Entschuldigung",
+                ""
+            ],
+            "guid": "n_ar1sAUTR",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Pardon? / Could you repeat that?",
+                "Wie bitte?",
+                ""
+            ],
+            "guid": "b(H}GYZ:Nw",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "address",
+                "die Adresse, die Adressen",
+                ""
+            ],
+            "guid": "NBM:@cTo#&",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "please / here you go",
+                "bitte",
+                ""
+            ],
+            "guid": "H!QM^r8;H+",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "letter (of the alphabet)",
+                "der Buchstabe, die Buchstaben",
+                ""
+            ],
+            "guid": "G)_RJ!LKU]",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to spell (something)",
+                "buchstabieren (buchstabiert, buchstabierte, hat buchstabiert)",
+                ""
+            ],
+            "guid": "LNv7#:ok.]",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Could you spell that? (informal)",
+                "Bitte buchstabiere das.",
+                ""
+            ],
+            "guid": "BthHy}q^5l",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Please spell that. (formal)",
+                "Bitte buchstabieren Sie das.",
+                ""
+            ],
+            "guid": "CKp~JdH!T@",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "that",
+                "das",
+                ""
+            ],
+            "guid": "yy<8%yLXs?",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to fly",
+                "fliegen (fliegt, flog, ist geflogen)",
+                ""
+            ],
+            "guid": "u/Wz1v0n#;",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "house number",
+                "die Hausnummer, die Hausnummern",
+                ""
+            ],
+            "guid": "g&X%~+YCS#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Slowly, please.",
+                "Langsam bitte.",
+                ""
+            ],
+            "guid": "fr5}s]G6P3",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "mom",
+                "die Mama, die Mamas",
+                ""
+            ],
+            "guid": "gO{J4irTvm",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "name",
+                "der Name, die Namen",
+                ""
+            ],
+            "guid": "CX|+qaBTW)",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "My name is ...",
+                "Mein Name ist ...",
+                ""
+            ],
+            "guid": "PFO*f?H!w3",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your name? (informal)",
+                "Wie ist dein Name?",
+                ""
+            ],
+            "guid": "N1{LivO@n-",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your name? (formal)",
+                "Wie ist Ihr Name?",
+                ""
+            ],
+            "guid": "cw~6/%]<FD",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "no",
+                "nein",
+                ""
+            ],
+            "guid": "l:E<,t!so9",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "again",
+                "noch einmal (short: noch mal)",
+                ""
+            ],
+            "guid": "sC7tj2xrK=",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Again, please.",
+                "Noch einmal bitte.",
+                ""
+            ],
+            "guid": "N^YbNr!)x}",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "street / road",
+                "die Straße, die Straßen",
+                ""
+            ],
+            "guid": "fY&XT9VTD}",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to look for something",
+                "etwas suchen (sucht, suchte, hat gesucht)",
+                ""
+            ],
+            "guid": "p?f9Ss]V{f",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "aunt",
+                "die Tante, die Tanten",
+                ""
+            ],
+            "guid": "Ih<Trm+w>&",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "How do you write/spell that?",
+                "Wie schreibt man das?",
+                ""
+            ],
+            "guid": "nu_#1GoQ=[",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "but",
+                "aber",
+                "dw-german"
+            ],
+            "guid": "O$lbW/w{C@",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "That/This is Nico.",
+                "Das ist Nico.",
+                "dw-german"
+            ],
+            "guid": "k~Wim.yN2e",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "German teacher (male)",
+                "der Deutschlehrer, die Deutschlehrer",
+                "dw-german"
+            ],
+            "guid": "cb[x+]`DUq",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "German teacher (female)",
+                "die Deutschlehrerin, die Deutschlehrerinnen",
+                "dw-german"
+            ],
+            "guid": "sArTQ<.0;A",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "you (informal)",
+                "du",
+                "dw-german"
+            ],
+            "guid": "IK`?da7K%Z",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "You are Emma.",
+                "Du bist Emma.",
+                "dw-german"
+            ],
+            "guid": "8LG1=Q%0h",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "to be called / to be named",
+                "heißen (heißt, hieß, hat geheißen)",
+                "dw-german"
+            ],
+            "guid": "r#kT~8*ImC",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I",
+                "ich",
+                "dw-german"
+            ],
+            "guid": "c8/x$dJ42f",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "I am ...",
+                "Ich bin ...",
+                "dw-german"
+            ],
+            "guid": "B{/o9<2wU#",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "My name is Nico. (with heißen)",
+                "Ich heiße Nico.",
+                "dw-german"
+            ],
+            "guid": "oJ36Diwc!e",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "now",
+                "jetzt",
+                "dw-german"
+            ],
+            "guid": "b+6yMwgdn}",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Or not? / Isn&#x27;t that right?",
+                "Oder?",
+                "dw-german"
+            ],
+            "guid": "n1d]yT%J{`",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "gone",
+                "weg",
+                "dw-german"
+            ],
+            "guid": "P=#[z#%E0H",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "who",
+                "wer",
+                "dw-german"
+            ],
+            "guid": "Ets|S91E8&",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Who are you? (informal)",
+                "Wer bist du?",
+                "dw-german"
+            ],
+            "guid": "A45XfXgHq-",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Who are you? (formal)",
+                "Wer sind Sie?",
+                "dw-german"
+            ],
+            "guid": "i#icTLqv,g",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your name? (formal, with heißen)",
+                "Wie heißen Sie?",
+                "dw-german"
+            ],
+            "guid": "L52jp&=zVF",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "What is your name? (informal, with heißen)",
+                "Wie heißt du?",
+                ""
+            ],
+            "guid": "Ade7,U}{EJ",
+            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
+            "tags": [
+                "dw-german"
+            ]
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
