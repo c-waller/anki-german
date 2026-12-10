@@ -78,23 +78,33 @@
         "015db987f0355b872b624cce85cd3157_r92ex4bm.jpg",
         "03e91157f2b76db78872bb2a7affcac0_91czv42p.jpg",
         "06a006f8a5ab743fd97168942db578d7_1agdwhby.jpg",
+        "06c227286c3b105943aa3713d4f4a57d_4tiabtle.jpg",
         "0e6a6218e15aea199d31d148fd3dac66_aulc8d1t.jpg",
         "12e5166ab839dcff8283a8ec9abc50e2_9cu9jgp8.jpg",
         "13444c1930336f37a2a1875f299d009f_3lgh_53v.jpg",
         "164e9543c2c8a1d1a17d2cdb7cc11291_h0yx2p85.jpg",
         "17ff974ee9a1dcd2ef1f916a07e96ddc_1vmbnvrp.jpg",
         "1b65491c16ebef114e83455f9b0c0e89_vjh_wydi.jpg",
+        "20f5920e6831b9d0b29aa23fe0e03e3c_8xn213q2.jpg",
+        "295ff9ef1d2748411f59d14d897f75de_4wtcyx7p.jpg",
+        "2ce1d5a231a87168f930fd7b16b33dd6_ou7pg29l.jpg",
         "328753bd42df8e837c6d49ffd9a14c0b_qfz_f1jv.jpg",
+        "391e08062d8e1a29416eac590070c4c4_hmkn6t77.jpg",
+        "3ccd63ac305dbbe9c069b8055f030a8b_xe3qryrp.jpg",
         "493a56d575750d4a88c8599b9f440171_061a1vmm.jpg",
         "52f1e90b4ca6fc8793c87bf0fdaf0290_z5nf0w1u.jpg",
         "5417776520f5fade969aa2f93148d736_uvzthkpr.jpg",
         "5e385b32cb826f4e245323a1f07cfd5d_znv3cxq2.jpg",
         "6409c0eaf50d6f4f5605420ff3b5922d_7zjnmht4.jpg",
+        "64fb296e230df0e33078419e49a4ecdd_nynxeou8.jpg",
         "6a1a0f700c72d1bf473a728166425c3b_5eos1lwy.jpg",
         "794baf8650b04a7edf09a9762554b40f_yiwfvswi.jpg",
+        "7ab9e808cf62f27683f855f01d22be8d_2400wen0.jpg",
         "8709e219f4ad945bbb4ecae8d8422b9d_avtjj2kd.jpg",
         "956613ac0a5d30c3d3d16fb11ae459c5_uvqqjk2y.jpg",
         "96051737de7f7d22782ed05ff34e9d7c_uzucxjar.jpg",
+        "aa3082d2999557ae9c4fce6fafac9e45_feu2m5fm.jpg",
+        "bb4368710b1ea2e24b911e67d7741842_qj0izn7p.jpg",
         "d2051dc9adc5f848d526c0f19121d360_pt0exdz5.jpg",
         "d47c8b1751dfe36ed4e9485b7b97ee41_fw3v0_78.jpg",
         "da1c0f7b27f855d1fcfb6b20e108bd1c_14la4hma.jpg",
@@ -1828,7 +1838,7 @@
             "fields": [
                 "police",
                 "die Polizei",
-                ""
+                "<img src=\"7ab9e808cf62f27683f855f01d22be8d_2400wen0.jpg\" class=\"imgsearch\">"
             ],
             "guid": "xBVO>),3t*",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -1932,7 +1942,7 @@
             "fields": [
                 "father",
                 "der Vater, die Väter",
-                ""
+                "<img src=\"aa3082d2999557ae9c4fce6fafac9e45_feu2m5fm.jpg\" class=\"imgsearch\">"
             ],
             "guid": "s*wB6TRPQw",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2295,8 +2305,8 @@
             "__type__": "Note",
             "fields": [
                 "France",
-                "(das) Frankreich",
-                ""
+                "das Frankreich",
+                "<img src=\"2ce1d5a231a87168f930fd7b16b33dd6_ou7pg29l.jpg\" class=\"imgsearch\">"
             ],
             "guid": "dE$gx#tm/j",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2308,8 +2318,8 @@
             "__type__": "Note",
             "fields": [
                 "the USA",
-                "die USA (plural)",
-                ""
+                "die USA",
+                "<img src=\"06c227286c3b105943aa3713d4f4a57d_4tiabtle.jpg\" class=\"imgsearch\">"
             ],
             "guid": "E7G5YKH;s4",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2322,7 +2332,7 @@
             "fields": [
                 "Switzerland",
                 "die Schweiz",
-                ""
+                "<img src=\"3ccd63ac305dbbe9c069b8055f030a8b_xe3qryrp.jpg\" class=\"imgsearch\">"
             ],
             "guid": "Cw.>6xA`ay",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2333,9 +2343,9 @@
         {
             "__type__": "Note",
             "fields": [
-                "Great Britain / the UK",
-                "(das) Großbritannien",
-                ""
+                "Great Britain",
+                "das Großbritannien",
+                "<img src=\"64fb296e230df0e33078419e49a4ecdd_nynxeou8.jpg\" class=\"imgsearch\">"
             ],
             "guid": "z.T3k2CL~X",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2347,8 +2357,8 @@
             "__type__": "Note",
             "fields": [
                 "England",
-                "(das) England",
-                ""
+                "das England",
+                "<img class=\"imgsearch\" src=\"64fb296e230df0e33078419e49a4ecdd_nynxeou8.jpg\">"
             ],
             "guid": "f@6$+bhn{",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2412,7 +2422,7 @@
             "__type__": "Note",
             "fields": [
                 "English (language)",
-                "(das) Englisch",
+                "das Englisch",
                 ""
             ],
             "guid": "n!Pj;6pVF`",
@@ -2425,7 +2435,7 @@
             "__type__": "Note",
             "fields": [
                 "French (language)",
-                "(das) Französisch",
+                "das Französisch",
                 ""
             ],
             "guid": "AgXSgLQa?r",
@@ -2438,8 +2448,8 @@
             "__type__": "Note",
             "fields": [
                 "Canada",
-                "(das) Kanada",
-                ""
+                "das Kanada",
+                "<img src=\"295ff9ef1d2748411f59d14d897f75de_4wtcyx7p.jpg\" class=\"imgsearch\">"
             ],
             "guid": "G}|!I9TDdA",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2451,8 +2461,8 @@
             "__type__": "Note",
             "fields": [
                 "Nigeria",
-                "(das) Nigeria",
-                ""
+                "das Nigeria",
+                "<img src=\"391e08062d8e1a29416eac590070c4c4_hmkn6t77.jpg\" class=\"imgsearch\">"
             ],
             "guid": "ugto[0ab?*",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2464,8 +2474,8 @@
             "__type__": "Note",
             "fields": [
                 "Russia",
-                "(das) Russland",
-                ""
+                "das Russland",
+                "<img src=\"20f5920e6831b9d0b29aa23fe0e03e3c_8xn213q2.jpg\" class=\"imgsearch\">"
             ],
             "guid": "zwIx9l0bX6",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2477,8 +2487,8 @@
             "__type__": "Note",
             "fields": [
                 "Austria",
-                "(das) Österreich",
-                ""
+                "das Österreich",
+                "<img src=\"bb4368710b1ea2e24b911e67d7741842_qj0izn7p.jpg\" class=\"imgsearch\">"
             ],
             "guid": "wwS}D>+42~",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
@@ -2507,19 +2517,6 @@
                 ""
             ],
             "guid": "EjgUP{>E&R",
-            "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
-            "tags": [
-                "countries"
-            ]
-        },
-        {
-            "__type__": "Note",
-            "fields": [
-                "I am American with Nigerian roots.",
-                "Ich bin Amerikaner mit nigerianischen Wurzeln.",
-                ""
-            ],
-            "guid": "LnJXq!sIx7",
             "note_model_uuid": "d80252a0-f279-11f1-93be-a9d9eefcfd47",
             "tags": [
                 "countries"
